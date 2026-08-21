@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Alpha Node | Sovereign Command</title>
+    <script>
+        window.process = { env: { GEMINI_API_KEY: "" } };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script async src="https://js.stripe.com/v3/buy-button.js" crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --bg-dark: #05060b;
+            --font-head: 'Rajdhani', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+        body {
+            background-color: var(--bg-dark);
+            font-family: var(--font-body);
+            color: white;
+            margin: 0;
+            overflow: hidden;
+            height: 100vh;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .font-rajdhani { font-family: var(--font-head); }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "Alpha Node - NVK Sovereign Command",
+  "description": "A high-performance executive dashboard and autonomous research architect for NVK Global, featuring real-time division metrics and AI-driven strategic planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
